@@ -48,5 +48,6 @@ This code block follows the MVC (Model-View-Controller) architectural pattern. T
   │   ├── **MapController.cs**
   ```
 
+## Docker Compose Configuration
 * **Docker Compose Configuration
 
