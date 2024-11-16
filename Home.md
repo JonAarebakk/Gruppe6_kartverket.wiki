@@ -1,2 +1,2 @@
-# Welcome to out Gruppe6_kartverket wiki  🚀
+# Welcome to our Gruppe6_kartverket wiki  🚀
 
