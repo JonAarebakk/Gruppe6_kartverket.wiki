@@ -1,7 +1,8 @@
-# Welcome to our Gruppe6_kartverket wiki  🚀
-
-
 # Kartverket GitHub Wiki
+
+## # Welcome to our Gruppe6_kartverket wiki  🚀
+
+
 
 Welcome to the Kartverket GitHub Wiki! This Wiki serves as the official documentation for group 6 prosject for Kartverket 
 
