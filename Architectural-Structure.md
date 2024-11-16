@@ -41,7 +41,6 @@ This code block follows the MVC (Model-View-Controller) architectural pattern. T
 * **Controller**
   Controller classes like `HomeController` receive HTTP requests, initiate processes, and redirect to the appropriate view to display results.
 
-  ## Controllers
 
   ```
   │   ├── **HomeController.cs**
