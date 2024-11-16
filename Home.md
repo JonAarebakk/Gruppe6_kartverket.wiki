@@ -1,5 +1,5 @@
 
-# Welcome to our Gruppe6_kartverket wiki  🚀
+# Gruppe6_kartverket wiki  🚀
 
 
 
