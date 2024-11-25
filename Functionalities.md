@@ -10,6 +10,8 @@ Both caseworker users and crowd-sourced users can register when entering the web
 
 * The user can look at their submitted case report and follow the status of their respective case.
 
+* The caseworker is able to look at the cases, have their own inbox, and can filter cases.
+
 * The caseworkers are able to change the status of the cases. This way the users can see when the case are being worked on and resolved.
 
 
