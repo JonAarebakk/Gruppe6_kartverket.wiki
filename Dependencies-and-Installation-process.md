@@ -32,11 +32,7 @@ dotnet ef migrations add InitialCreate
 
 dotnet ef database update
 
-## 6. Docker compose:
-
-docker-compose up -d
-
-## 7. Run the Project:
+## 6. Run the Project:
 
 dotnet run
 
