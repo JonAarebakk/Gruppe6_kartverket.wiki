@@ -6,7 +6,7 @@ Both caseworker users and crowd-sourced users can register when entering the web
 
 ## Dashboard Operations
 
-* The user can utilise the map to pinpoint where they would like to create a report. The reports can be regarding any update that would need to be on a map. These reports can be about updating names, roads, buildings in case they either are missing or changed in reality. Users can also add a description with the report, and attach a picture to visualise better. The user can then submit this report to the caseworker.
+* The user can utilise the map to pinpoint where they would like to create a report. The reports can be regarding any update that would need to be on a map. These reports can be about updating names, roads, buildings in case they either are missing or changed in reality. Users can also add a description with the report. The user can then submit this report to the caseworker.
 
 * The user can look at their submitted case report and follow the status of their respective case.
 
