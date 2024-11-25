@@ -10,29 +10,29 @@ here is a an overview over the dependencies used in the project
 ![bilde](https://github.com/user-attachments/assets/06818c5a-26de-4bb7-b119-ce4e258e8f8b)
 
 
-## Installation
+# Installation
 
-# 1. Clone the project:
+## 1. Clone the project:
 
 bash git clone https://github.com/JonAarebakk/Gruppe6_kartverket.git cd project-name
 
-# 2. Install Dependencies:
+## 2. Install Dependencies:
 
 dotnet restore
 
-# 3. Install Entity Framework Tool
+## 3. Install Entity Framework Tool
 
 dotnet tool install --global dotnet-ef
 
-# 4. Create Migrations:
+## 4. Create Migrations:
 
 dotnet ef migrations add InitialCreate
 
-# 5. Update Database:
+## 5. Update Database:
 
 dotnet ef database update
 
-6. Run the Project:
+## 6. Run the Project:
 
 dotnet run
 
