@@ -1,3 +1,5 @@
+
+***
 # Created an appsettings.json file with the following content
 
 
@@ -21,7 +23,7 @@
   },
   "AllowedHosts": "*"
 }`
-
+***
 
 ## Description:
 
@@ -39,3 +41,5 @@ ApiSettings
 •	StedsnavnApiBaseUrl: Base URL for the Stedsnavn API.
 AllowedHosts
 •	AllowedHosts: Specifies the allowed hosts for the application. The wildcard * allows all hosts.
+
+
