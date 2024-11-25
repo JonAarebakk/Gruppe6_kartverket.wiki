@@ -20,11 +20,10 @@
     "StedsnavnApiBaseUrl": "https://api.kartverket.no/stedsnavn/v1"
   },
   "AllowedHosts": "*"
-}```
+}
 
 
-## Description:
-
+```## Description:
 ConnectionStrings
 •	DefaultConnection: Contains the database connection string used to connect to the MySQL database.
 Logging
