@@ -34,7 +34,7 @@ dotnet ef database update
 
 ## 6. Docker compose:
 
-Navigate to the docker-compose.yml file, and then run     docker-compose up --build
+docker-compose up --build
 
 ## 7. Run the Project:
 
