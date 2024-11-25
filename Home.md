@@ -16,5 +16,5 @@ Welcome to the Kartverket GitHub Wiki! This Wiki serves as the official document
 
 ## Contact Us
 
-Have questions or feedback about Kartverket's open source projects? Send us a message hear on GitHub
+Have questions or feedback about Kartverket's open source projects? Send a message to us on GitHub 😃 
 
