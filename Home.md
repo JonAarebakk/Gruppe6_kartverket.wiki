@@ -21,6 +21,16 @@ Welcome to the Kartverket GitHub Wiki! This Wiki serves as the official document
 
 
 
+
+
+
+
+
+
+
+![image](https://github.com/user-attachments/assets/b577f242-369c-4bfd-8132-e8427e475e39)
+
+
 ## Contact Us
 
 Have questions or feedback about Kartverket's open source projects? Send a message to us on GitHub 😃 
