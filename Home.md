@@ -13,7 +13,7 @@ Welcome to the Kartverket GitHub Wiki! This Wiki serves as the official document
 - [Github-Action-Pages](https://github.com/JonAarebakk/Gruppe6_kartverket/wiki/Github-Action-Pages)
 - [Unit testing](https://github.com/JonAarebakk/Gruppe6_kartverket/wiki/Unit-testing)
 - [Application Showcase](https://github.com/JonAarebakk/Gruppe6_kartverket/wiki/Application-Showcase)
-- [Start Process for Windows and MacOS](https://github.com/JonAarebakk/Gruppe6_kartverket/wiki/Start-process)
+- [Start Process for Windows and MacOS](https://github.com/JonAarebakk/Gruppe6_kartverket/wiki/Start-process-for-Windows-and-MacOS)
 
 
 ## Contact Us
