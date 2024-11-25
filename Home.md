@@ -1,4 +1,4 @@
-
+![Kartverket Logo](https://www.kartverket.no/public/images/logo/kartverket-logo-large.svg)
 # Gruppe6_kartverket wiki  🚀
 
 
