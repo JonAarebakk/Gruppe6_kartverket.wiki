@@ -7,4 +7,4 @@ To watch the video, simply click on the image to be redirected to the youtube li
 ## Admin user showcase
 [![Watch the video](https://img.youtube.com/vi/J-zHsVjlqYg/0.jpg)](https://studio.youtube.com/video/J-zHsVjlqYg/edit)
 
-## Vanlig user showcase
+## Normal user showcase
