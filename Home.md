@@ -9,6 +9,7 @@ Welcome to the Kartverket GitHub Wiki! This Wiki serves as the official document
 - [Architectural Structure](https://github.com/JonAarebakk/Gruppe6_kartverket/wiki/Architectural-Structure)
 - [Configuration File](https://github.com/JonAarebakk/Gruppe6_kartverket/wiki/Configuration-File)
 - [Dependencies and Installation process](https://github.com/JonAarebakk/Gruppe6_kartverket/wiki/Dependencies-and-Installation-process)
+- [Functionalities](https://github.com/JonAarebakk/Gruppe6_kartverket/wiki/Functionalities)
 - [Github-Action-Pages](https://github.com/JonAarebakk/Gruppe6_kartverket/wiki/Github-Action-Pages)
 - [Unit testing](https://github.com/JonAarebakk/Gruppe6_kartverket/wiki/Unit-testing)
 - [User Manual](https://github.com/JonAarebakk/Gruppe6_kartverket/wiki/User-Manual)
