@@ -9,6 +9,7 @@
 - [Configuration File](https://github.com/JonAarebakk/Gruppe6_kartverket/wiki/Configuration-File)
 - [Dependencies](https://github.com/JonAarebakk/Gruppe6_kartverket/wiki/Dependencies)
 - [Docker Implementation](https://github.com/JonAarebakk/Gruppe6_kartverket/wiki/Docker-Implementation)
+- [Faults](https://github.com/JonAarebakk/Gruppe6_kartverket/wiki/Faults)
 - [Functionalities](https://github.com/JonAarebakk/Gruppe6_kartverket/wiki/Functionalities)
 - [Github-Action-Pages](https://github.com/JonAarebakk/Gruppe6_kartverket/wiki/Github-Action-Pages)
 - [Project Title and Description](https://github.com/JonAarebakk/Gruppe6_kartverket/wiki/Project-Title-and-Description)
