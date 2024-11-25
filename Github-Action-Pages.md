@@ -19,6 +19,7 @@ Github actions were added late in the project, and should've been added earlier 
 
 ## -------------- Elias ---------------
 ![bilde](https://github.com/user-attachments/assets/e726d756-e0b6-4f6c-8182-1435dd2fe3b6)
+![bilde](https://github.com/user-attachments/assets/4ca2859a-dd94-4b5c-867c-623200c0b96b)
 
 ## -------------- Elias ---------------
 
