@@ -10,7 +10,7 @@ here is a an overview over the dependencies used in the project
 ![bilde](https://github.com/user-attachments/assets/06818c5a-26de-4bb7-b119-ce4e258e8f8b)
 
 
-# Installation
+# Installation and start up
 
 ## 1. Clone the project:
 
@@ -24,15 +24,11 @@ dotnet restore
 
 dotnet tool install --global dotnet-ef
 
-## 4. Create Migrations:
-
-dotnet ef migrations add InitialCreate
-
-## 5. Update Database:
+## 4. Update Database:
 
 dotnet ef database update
 
-## 6. Run the Project:
+## 5. Run the Project:
 
 dotnet run
 
