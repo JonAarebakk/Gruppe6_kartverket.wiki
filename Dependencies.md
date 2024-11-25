@@ -10,26 +10,5 @@ here is a an overview over the dependencies used in the project
 ![bilde](https://github.com/user-attachments/assets/06818c5a-26de-4bb7-b119-ce4e258e8f8b)
 
 
-# Installation and start up
-
-## 1. Clone the project:
-
-bash git clone https://github.com/JonAarebakk/Gruppe6_kartverket.git cd project-name
-
-## 2. Install Dependencies:
-
-dotnet restore
-
-## 3. Install Entity Framework Tool
-
-dotnet tool install --global dotnet-ef
-
-## 4. Update Database:
-
-dotnet ef database update
-
-## 5. Run the Project:
-
-dotnet run
 
 
