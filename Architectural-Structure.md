@@ -1,53 +1,74 @@
 This code block follows the MVC (Model-View-Controller) architectural pattern. This pattern separates the application into three main components, providing a modular and easily maintainable structure.
 
-## Models
+# Model
+The Model includes classes that represent the application's data structure and handle database interactions. These typically include database entities, application context, and data transfer objects. In this project, the ApplicationDbContext class is responsible for database operations, while additional classes represent the data used in the application.
 
-* **Model**
-  Includes data models such as the `AppDbContext` class and other related classes. Database operations and user authorization processes are handled in this layer.
+<pre>
+├── Database
+│   ├── CaseLocation.cs
+│   ├── CaseRecord.cs
+│   ├── User.cs
+│   ├── UserInfo.cs
+│   ├── UserTypes.cs
+├── Identity
+│   ├── ApplicationUser.cs
+├── ViewModels
+    ├── CaseDetailsViewModel.cs
+    ├── CaseRegistrationModel.cs
+    ├── CaseWorkerPageV2ViewModel.cs
+    ├── ErrorViewModel.cs
+    ├── HomeViewModel.cs
+    ├── LoginModel.cs
+    ├── RegistrationFormModel.cs
+    ├── SettingsModel.cs
+    ├── UserPageViewModel.cs
+</pre>
 
+# View
+The View is the layer responsible for the application's user interface. It contains Razor views (.cshtml files) to dynamically render data and layout pages shared across multiple views. Static files such as CSS, JavaScript, and images reside in the wwwroot folder.
 
+<pre>
+├── Account
+│   ├── Login.cshtml
+│   ├── Register.cshtml
+│   ├── RegistrationSuccess.cshtml
+├── CaseInfo
+│   ├── CaseInfo.cshtml
+├── CaseWorker
+│   ├── _caseRecordsTable.cshtml
+│   ├── CaseDetails.cshtml
+│   ├── CaseWorkerPageV2.cshtml
+├── Home
+│   ├── Index.cshtml
+│   ├── LeafletMapPage.cshtml
+│   ├── Privacy.cshtml
+├── LandingPage
+│   ├── LandingPage.cshtml
+│   ├── LinkPage.cshtml
+├── MapPage
+│   ├── MapPage.cshtml
+├── Settings
+│   ├── Settings.cshtml
+├── Shared
+│   ├── _Layout.cshtml
+│   ├── _ValidationScriptsPartial.cshtml
+├── UserPage
+    ├── UserPage.cshtml
+    ├── _ViewImports.cshtml
+    ├── _ViewStart.cshtml
+</pre>
 
-  ```
-  │   ├── **UserModel.cs**
-  │   ├── **CaseModel.cs**
-  │   ├── **MapModel.cs**
-  │   ├── **ErrorViewModel.cs**
-  ```
+# Controller
+The Controller layer processes user requests, retrieves the necessary data through the Model, and returns the appropriate View. Each controller corresponds to a distinct set of application functionality, ensuring the separation of concerns.
 
-## Views
-
-* **View**
-  Includes elements related to the user interface, such as Razor pages in the `Views` folder and static files (CSS, JavaScript, etc.) in the `wwwroot` folder.
-
-
-
-  ```
-  │   ├── **Home**
-  │   │   ├── **Index.cshtml**
-  │   ├── **User**
-  │   │   ├── **Profile.cshtml**
-  │   │   ├── **Settings.cshtml**
-  │   │   ├── **UserPage.cshtml**
-  │   ├── **Map**
-  │   │   ├── **MapPage.cshtml**
-  │   ├── **Shared**
-  │   │   ├── **_Layout.cshtml**
-  │   │   ├── **_ValidationScriptsPartial.cshtml**
-
-
-## Controllers
-  
-
-* **Controller**
-  Controller classes like `HomeController` receive HTTP requests, initiate processes, and redirect to the appropriate view to display results.
-
-
-  ```
-  │   ├── **HomeController.cs**
-  │   ├── **UserController.cs**
-  │   ├── **MapController.cs**
-  ```
-
-## Docker Compose Configuration
-* **Docker Compose Configuration
+<pre>
+├── AccountController.cs
+├── CaseInfoController.cs
+├── CaseWorkerController.cs
+├── HomeController.cs
+├── LandingPageController.cs
+├── MapPageController.cs
+├── SettingsController.cs
+├── UserPageController.cs
+</pre>
 
