@@ -15,6 +15,7 @@
 - [Project Title and Description](https://github.com/JonAarebakk/Gruppe6_kartverket/wiki/Project-Title-and-Description)
 - [Application Showcase](https://github.com/JonAarebakk/Gruppe6_kartverket/wiki/Application-Showcase)
 - [Start Process for Windows and MacOS](https://github.com/JonAarebakk/Gruppe6_kartverket/wiki/Start-process-for-Windows-and-MacOS)
+- [Unit Tests](https://github.com/JonAarebakk/Gruppe6_kartverket/wiki/Unit-tests)
 - [XSS and CSRF Protection](https://github.com/JonAarebakk/Gruppe6_kartverket/wiki/XSS-and-CSRF-Protection)
 
 
