@@ -5,6 +5,7 @@
 
 Welcome to the Kartverket GitHub Wiki! This Wiki serves as the official documentation for group 6 prosject for Kartverket 
 
+
 ## Table of Contents
 - [Architectural Structure](https://github.com/JonAarebakk/Gruppe6_kartverket/wiki/Architectural-Structure)
 - [Configuration File](https://github.com/JonAarebakk/Gruppe6_kartverket/wiki/Configuration-File)
