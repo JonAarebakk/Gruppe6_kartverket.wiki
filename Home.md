@@ -14,6 +14,7 @@ Welcome to the Kartverket GitHub Wiki! This Wiki serves as the official document
 - [Docker Implementation](https://github.com/JonAarebakk/Gruppe6_kartverket/wiki/Docker-Implementation)
 - [Functionalities](https://github.com/JonAarebakk/Gruppe6_kartverket/wiki/Functionalities)
 - [Github-Action-Pages](https://github.com/JonAarebakk/Gruppe6_kartverket/wiki/Github-Action-Pages)
+- [Project Title and Description](https://github.com/JonAarebakk/Gruppe6_kartverket/wiki/Project-Title-and-Description)
 - [Unit testing](https://github.com/JonAarebakk/Gruppe6_kartverket/wiki/Unit-testing)
 - [Application Showcase](https://github.com/JonAarebakk/Gruppe6_kartverket/wiki/Application-Showcase)
 - [Start Process for Windows and MacOS](https://github.com/JonAarebakk/Gruppe6_kartverket/wiki/Start-process-for-Windows-and-MacOS)
