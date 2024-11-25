@@ -23,21 +23,25 @@
 }
 
 
-```C#
-## Description:
-ConnectionStrings
+# Description:
+
+##ConnectionStrings
 •	DefaultConnection: Contains the database connection string used to connect to the MySQL database.
-Logging
+
+##Logging
 •	LogLevel: Determines the logging levels for different parts of the application.
 •	Default: Sets the default logging level.
 •	Microsoft.AspNetCore: Sets the logging level specifically for ASP.NET Core components.
-Kestrel
+
+##Kestrel
 •	RequestEncoding: Specifies the encoding for incoming requests.
 •	ResponseEncoding: Specifies the encoding for outgoing responses.
-ApiSettings
+
+##ApiSettings
 •	KommuneInfoApiBaseUrl: Base URL for the KommuneInfo API.
 •	StedsnavnApiBaseUrl: Base URL for the Stedsnavn API.
-AllowedHosts
+
+##AllowedHosts
 •	AllowedHosts: Specifies the allowed hosts for the application. The wildcard * allows all hosts.
 
 
