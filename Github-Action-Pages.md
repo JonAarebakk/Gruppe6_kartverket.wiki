@@ -1,6 +1,6 @@
 ### Github actions
 
-Github actions were added late in the project, and should've been added earlier to gain a better insight into the workflow. Because of the late addition, the overall picture cannot be painted to give a proper overview of how this was utilised. Yet, we were able to try it out to some extent at the final stretch of this project. The error is due to a test not agreeing with the application. The last merge from Kata, has all checkmarks and no migration errors, which further proves this.
+Github actions were added late in the project, and should've been added earlier to gain a better insight into the workflow. Because of the late addition, the overall picture cannot be painted to give a proper overview of how this was utilised. Yet, we were able to try it out to some extent at the final stretch of this project. The error is due to a test not agreeing with the application. The last merge from Kata at the bottom, has all checkmarks and no migration errors, which further proves this.
 
 
 ## ------------ Mathias -------------
@@ -22,7 +22,6 @@ Github actions were added late in the project, and should've been added earlier 
 ![bilde](https://github.com/user-attachments/assets/4ca2859a-dd94-4b5c-867c-623200c0b96b)
 
 ## -------------- Kata ---------------
-![bilde](https://github.com/user-attachments/assets/10390adb-2535-487e-9015-2b8b1b42748f)
-
+![bilde](https://github.com/user-attachments/assets/7e37ca83-f5d7-4334-bec3-64b31a377f8e)
 
 
