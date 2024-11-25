@@ -8,3 +8,5 @@ To watch the video, simply click on the image to be redirected to the youtube li
 [![Watch the video](https://img.youtube.com/vi/J-zHsVjlqYg/0.jpg)](https://studio.youtube.com/video/J-zHsVjlqYg/edit)
 
 ## Normal user showcase
+
+[![Watch the video](https://img.youtube.com/vi/hIbGdifSHEQ/0.jpg)](https://studio.youtube.com/video/hIbGdifSHEQ/edit)
