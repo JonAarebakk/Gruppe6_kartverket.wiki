@@ -1,3 +1,4 @@
+![Docker Icon](https://images.crunchbase.com/image/upload/c_pad,h_256,w_256,f_auto,q_auto:eco,dpr_1/ywjqppks5ffcnbfjuttq)
 # Docker Compose Configuration
 
 ## Version
