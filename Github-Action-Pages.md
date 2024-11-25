@@ -11,11 +11,16 @@ Github actions were added late in the project, and should've been added earlier 
 ![bilde](https://github.com/user-attachments/assets/8283b994-1b9d-4739-b99b-67887aab9204)
 ![bilde](https://github.com/user-attachments/assets/f44f1e72-d232-4707-ac87-1476c7e73f4e)
 
-
 ## -------------- Jørgen ---------------
 ![bilde](https://github.com/user-attachments/assets/7a62ad28-b6c1-43ca-9be2-ae6ec3b3c3b8)
 
 ## -------------- Stine ---------------
 ![bilde](https://github.com/user-attachments/assets/4b6003c0-0504-40e9-9cb8-a31dc8532a0d)
+
+## -------------- Elias ---------------
+![bilde](https://github.com/user-attachments/assets/e726d756-e0b6-4f6c-8182-1435dd2fe3b6)
+
+## -------------- Elias ---------------
+
 
 
