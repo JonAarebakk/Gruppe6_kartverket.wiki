@@ -1,4 +1,4 @@
-here is a quick overview over the dependencies used in the project
+here is a an overview over the dependencies used in the project
 
 
 
