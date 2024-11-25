@@ -1,7 +1,7 @@
 # Created an appsettings.json file with the following content
 
 
-{
+`{
   "ConnectionStrings": {
     "DefaultConnection": "Server=localhost;Port=3308;Database=kartverket_tables;User=root;Password=passord123;"
   },
@@ -20,7 +20,7 @@
     "StedsnavnApiBaseUrl": "https://api.kartverket.no/stedsnavn/v1"
   },
   "AllowedHosts": "*"
-}
+}`
 
 
 ## Description:
