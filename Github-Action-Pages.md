@@ -1,6 +1,6 @@
 ### Github actions
 
-Github actions were added late in the project, and should've been added earlier to gain a better insight into the workflow. Because of the late addition, the overall picture cannot be painted to give a proper overview of how this was utilised. Yet, we were able to try it out to some extent at the final stretch of this project. The error is due to some test not agreeing with the application, the rest of the merging process should be fine.
+Github actions were added late in the project, and should've been added earlier to gain a better insight into the workflow. Because of the late addition, the overall picture cannot be painted to give a proper overview of how this was utilised. Yet, we were able to try it out to some extent at the final stretch of this project. The error is due to a test not agreeing with the application, the rest of the merging process should be fine. The application is functioning normally.
 
 
 ## ------------ Mathias -------------
