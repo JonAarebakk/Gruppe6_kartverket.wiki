@@ -1,5 +1,5 @@
 # Windows: 
-## 1. Clone repo 
+## 1. Clone repo https://github.com/JonAarebakk/Gruppe6_kartverket.git
 ## 2. Open .snl file in VS 
 ## 3. Open docker desktop 
 ## 4. Choose docker-compose as project in VS 
@@ -10,8 +10,8 @@
 
 
 
-# Mac: 
-## 1. Clone repo 
+# MacOS: 
+## 1. Clone repo https://github.com/JonAarebakk/Gruppe6_kartverket.git
 ## 2. open with rider 
 ## 3. open docker desktop 
 ## 4. choose docker-compose as project in rider 
