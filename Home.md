@@ -1,9 +1,6 @@
 ![Kartverket Logo](https://www.kartverket.no/public/images/logo/kartverket-logo-large.svg)
 # Gruppe6_kartverket wiki  🚀
-
-
-
-Welcome to the Kartverket GitHub Wiki! This Wiki serves as the official documentation for group 6 prosject for Kartverket 
+![image](https://github.com/user-attachments/assets/b577f242-369c-4bfd-8132-e8427e475e39)
 
 
 ## Table of Contents
@@ -25,10 +22,6 @@ Welcome to the Kartverket GitHub Wiki! This Wiki serves as the official document
 
 
 
-
-
-
-![image](https://github.com/user-attachments/assets/b577f242-369c-4bfd-8132-e8427e475e39)
 
 
 ## Contact Us
