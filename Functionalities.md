@@ -15,14 +15,14 @@ Both caseworker users and crowd-sourced users can register when entering the web
 
 # Contributors
 
-##Kata-Loore Tamm(https://github.com/KataLoore)
+Kata-Loore Tamm(https://github.com/KataLoore)
     
-##Jon Engravslia Aarebakk(https://github.com/JonAarebakk)
+Jon Engravslia Aarebakk(https://github.com/JonAarebakk)
 
-##Mathias José Bull Jørgensen (https://github.com/Bulldog2910)
+Mathias José Bull Jørgensen (https://github.com/Bulldog2910)
 
-##Stine Strand(https://github.com/stinest-uia)
+Stine Strand(https://github.com/stinest-uia)
 
-##Elias D. Simonsen(https://github.com/EliasSimmi2002)
+Elias D. Simonsen(https://github.com/EliasSimmi2002)
 
-##Jørgen Ege (https://github.com/JorgenEge)
+Jørgen Ege (https://github.com/JorgenEge)
