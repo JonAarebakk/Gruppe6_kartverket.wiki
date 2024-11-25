@@ -8,6 +8,7 @@ Welcome to the Kartverket GitHub Wiki! This Wiki serves as the official document
 
 ## Table of Contents
 - [Architectural Structure](https://github.com/JonAarebakk/Gruppe6_kartverket/wiki/Architectural-Structure)
+- [Application Showcase](https://github.com/JonAarebakk/Gruppe6_kartverket/wiki/Application-Showcase)
 - [Configuration File](https://github.com/JonAarebakk/Gruppe6_kartverket/wiki/Configuration-File)
 - [Dependencies](https://github.com/JonAarebakk/Gruppe6_kartverket/wiki/Dependencies)
 - [Docker Implementation](https://github.com/JonAarebakk/Gruppe6_kartverket/wiki/Docker-Implementation)
